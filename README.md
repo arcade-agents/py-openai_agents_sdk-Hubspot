@@ -295,6 +295,8 @@ The following tools require human confirmation before execution:
 - `Hubspot_UpdateEmailActivity`
 - `Hubspot_UpdateMeetingActivity`
 - `Hubspot_UpdateNoteActivity`
+- `Hubspot_LinkActivityToDeal`
+- `Hubspot_LinkContactToDeal`
 
 
 ## Getting Started
